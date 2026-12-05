@@ -1289,7 +1289,7 @@
     "6b2f9d5182f2a71f": {
       "id": "6b2f9d5182f2a71f",
       "firstSeenAt": "2026-08-28",
-      "lastSeenAt": "2026-11-26"
+      "lastSeenAt": "2026-12-05"
     },
     "9d69c630b1a40a90": {
       "id": "9d69c630b1a40a90",
@@ -1344,7 +1344,7 @@
     "237f056d78801b1d": {
       "id": "237f056d78801b1d",
       "firstSeenAt": "2026-08-29",
-      "lastSeenAt": "2026-12-02"
+      "lastSeenAt": "2026-12-05"
     },
     "e1b15906f6409e3d": {
       "id": "e1b15906f6409e3d",
@@ -2274,7 +2274,7 @@
     "11901c67dba64291": {
       "id": "11901c67dba64291",
       "firstSeenAt": "2026-10-04",
-      "lastSeenAt": "2026-11-04"
+      "lastSeenAt": "2026-12-05"
     },
     "24a0b7dece410085": {
       "id": "24a0b7dece410085",
@@ -3759,7 +3759,7 @@
     "8859313893017614": {
       "id": "8859313893017614",
       "firstSeenAt": "2026-11-12",
-      "lastSeenAt": "2026-12-01"
+      "lastSeenAt": "2026-12-05"
     },
     "0cffd99d69815cda": {
       "id": "0cffd99d69815cda",
@@ -3829,7 +3829,7 @@
     "e287d84fc2b9eb11": {
       "id": "e287d84fc2b9eb11",
       "firstSeenAt": "2026-11-13",
-      "lastSeenAt": "2026-12-04"
+      "lastSeenAt": "2026-12-05"
     },
     "9f0f954a18cae9e7": {
       "id": "9f0f954a18cae9e7",
@@ -4719,7 +4719,7 @@
     "8f5922e086f2e594": {
       "id": "8f5922e086f2e594",
       "firstSeenAt": "2026-11-28",
-      "lastSeenAt": "2026-12-04"
+      "lastSeenAt": "2026-12-05"
     },
     "da4221425ba256e7": {
       "id": "da4221425ba256e7",
@@ -5013,6 +5013,26 @@
     },
     "e097f38cff8e3540": {
       "id": "e097f38cff8e3540",
+      "firstSeenAt": "2026-12-05",
+      "lastSeenAt": "2026-12-05"
+    },
+    "62d9d40f0f1dbfaf": {
+      "id": "62d9d40f0f1dbfaf",
+      "firstSeenAt": "2026-12-05",
+      "lastSeenAt": "2026-12-05"
+    },
+    "a99d27bb2d25809b": {
+      "id": "a99d27bb2d25809b",
+      "firstSeenAt": "2026-12-05",
+      "lastSeenAt": "2026-12-05"
+    },
+    "27db24bf4d2539de": {
+      "id": "27db24bf4d2539de",
+      "firstSeenAt": "2026-12-05",
+      "lastSeenAt": "2026-12-05"
+    },
+    "c3c9406a2c410798": {
+      "id": "c3c9406a2c410798",
       "firstSeenAt": "2026-12-05",
       "lastSeenAt": "2026-12-05"
     }
