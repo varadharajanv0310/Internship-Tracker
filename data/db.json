@@ -1,56 +1,29 @@
 {
-  "generatedAt": "2026-12-17T13:38:20.134Z",
-  "runDate": "2026-12-17",
+  "generatedAt": "2026-12-17T22:23:28.481Z",
+  "runDate": "2026-12-18",
   "baselineRun": false,
   "roles": [
     {
-      "id": "b5078eea828785d1",
-      "company": "She Can Foundation",
-      "role": "Data Science",
-      "location": "Work From Home, Remote",
+      "id": "7ef78731090f6d63",
+      "company": "PrepLinc AI",
+      "role": "Front End Developer Internship",
+      "location": "Remote, India",
       "locationBucket": "Remote",
-      "stipend": null,
-      "url": "https://internshala.com/internship/detail/work-from-home-data-science-internship-at-she-can-foundation1797510195",
-      "postedAt": null,
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
-      "deadline": null,
+      "stipend": "₹16000–28000",
+      "url": "https://unstop.com/internships/front-end-developer-internship-preplinc-ai-1870993",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-31",
       "tier": 3,
-      "source": "internshala:1",
-      "sourceLabel": "Internshala — computer science — work from home",
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
       "odds": "Strong",
-      "oddsScore": 67,
+      "oddsScore": 72,
       "oddsReasons": [
-        "+ Data science / analytics (K Labs, real govt data)",
-        "+ Remote-friendly"
-      ],
-      "category": "data",
-      "reputed": false,
-      "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
-      "leadWithTag": "DS",
-      "isNew": true,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "6cba242761d870db",
-      "company": "Uncle Sam Tours",
-      "role": "Full Stack Development",
-      "location": "Hyderabad",
-      "locationBucket": "Other",
-      "stipend": null,
-      "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-hyderabad-at-uncle-sam-tours1797508603",
-      "postedAt": null,
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
-      "deadline": null,
-      "tier": 3,
-      "source": "internshala:3",
-      "sourceLabel": "Internshala — computer science — work from home p2",
-      "odds": "Moderate",
-      "oddsScore": 63,
-      "oddsReasons": [
-        "+ Full-stack React/Next.js/TS (PDS Global, production)"
+        "+ Full-stack React/Next.js/TS (PDS Global, production)",
+        "+ Remote-friendly",
+        "+ Paid role with a stated stipend"
       ],
       "category": "swe",
       "reputed": false,
@@ -61,26 +34,173 @@
       "closedAt": null
     },
     {
-      "id": "ad3aeff8534dfb4d",
-      "company": "Marsh McLennan",
-      "role": "Intern - Data Science",
-      "location": "Mumbai - Hiranandani",
+      "id": "6a3d350e54ba0131",
+      "company": "PrepLinc AI",
+      "role": "Full-Stack Developer",
+      "location": "Remote, India",
+      "locationBucket": "Remote",
+      "stipend": "₹350000–600000",
+      "url": "https://unstop.com/jobs/full-stack-developer-preplinc-ai-1870996",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-31",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Strong",
+      "oddsScore": 72,
+      "oddsReasons": [
+        "+ Full-stack React/Next.js/TS (PDS Global, production)",
+        "+ Remote-friendly",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "371d57f5a81b2cd6",
+      "company": "PrepLinc AI",
+      "role": "Data Science Internship",
+      "location": "Remote, India",
+      "locationBucket": "Remote",
+      "stipend": "₹16000–26000",
+      "url": "https://unstop.com/internships/data-science-internship-preplinc-ai-1870997",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-31",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Strong",
+      "oddsScore": 70,
+      "oddsReasons": [
+        "+ Data science / analytics (K Labs, real govt data)",
+        "+ Remote-friendly",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "data",
+      "reputed": false,
+      "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
+      "leadWithTag": "DS",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "de17a72e83747ead",
+      "company": "BestQ Software Private Limited",
+      "role": "Software Developer",
+      "location": "Remote, India",
+      "locationBucket": "Remote",
+      "stipend": "₹400000–600000",
+      "url": "https://unstop.com/jobs/software-developer-bestq-software-private-limited-1870989",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-31",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Moderate",
+      "oddsScore": 51,
+      "oddsReasons": [
+        "- No direct overlap with his core stack",
+        "+ Remote-friendly",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "1843b20ba0932b0f",
+      "company": "Metron Security",
+      "role": "Software Development Engineer",
+      "location": "Pune, Maharashtra, India",
       "locationBucket": "Other",
       "stipend": null,
-      "url": "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Mumbai---Hiranandani/Intern---Data-Science_R_372795",
-      "postedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
-      "deadline": null,
+      "url": "https://unstop.com/jobs/software-development-engineer-metron-security-1870911",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-31",
       "tier": 3,
-      "source": "board:workday:mmc-mmc",
-      "sourceLabel": "Marsh McLennan (workday)",
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Moderate",
+      "oddsScore": 42,
+      "oddsReasons": [
+        "- No direct overlap with his core stack"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "9af07251409b2116",
+      "company": "Ziloris",
+      "role": "Full Stack Developer",
+      "location": "Mumbai, Maharashtra, India",
+      "locationBucket": "Other",
+      "stipend": "₹5000–5000",
+      "url": "https://unstop.com/internships/full-stack-developer-ziloris-1870979",
+      "postedAt": "2026-12-17",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-31",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Strong",
+      "oddsScore": 66,
+      "oddsReasons": [
+        "+ Full-stack React/Next.js/TS (PDS Global, production)",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "c2cadea022b185c0",
+      "company": "Philips",
+      "role": "Intern - Data Science and AI Engineering",
+      "location": "Bengaluru, India",
+      "locationBucket": "Other",
+      "stipend": null,
+      "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Intern---Data-Science-and-AI-Engineering_590723",
+      "postedAt": "2026-12-17",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "deadline": null,
+      "tier": 2,
+      "source": "tracker:ai",
+      "sourceLabel": "speedyapply 2027 AI — INTERN_INTL",
       "odds": "Moderate",
       "oddsScore": 61,
       "oddsReasons": [
         "+ Data science / analytics (K Labs, real govt data)"
       ],
-      "category": "data",
+      "category": "ai-ml",
       "reputed": true,
       "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
       "leadWithTag": "DS",
@@ -89,105 +209,76 @@
       "closedAt": null
     },
     {
-      "id": "7107a987af2b5cbf",
-      "company": "VIJINDRA TECHNOLOGIES (OPC) PRIVATE LIMITED",
-      "role": "Software Engineer",
+      "id": "f88f7894b9c01b7f",
+      "company": "Fortune Analytics",
+      "role": "Machine Learning Engineer Internship",
       "location": "Remote, India",
       "locationBucket": "Remote",
-      "stipend": null,
-      "url": "https://unstop.com/jobs/software-engineer-vijindra-technologies-opc-private-limited-1870345",
-      "postedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
-      "deadline": "2026-12-20",
+      "stipend": "₹8000–12000",
+      "url": "https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-11-02",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-31",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Strong",
+      "oddsScore": 70,
+      "oddsReasons": [
+        "+ Data science / analytics (K Labs, real govt data)",
+        "+ Remote-friendly",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "ai-ml",
+      "reputed": false,
+      "leadWith": "SEVA + Calibration at Scale (4 papers)",
+      "leadWithTag": "research",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "678805426c9e3a26",
+      "company": "AVR Software Private Limited",
+      "role": "Software Engineer",
+      "location": "Bikaner, Rajasthan, India",
+      "locationBucket": "Other",
+      "stipend": "₹300000–600000",
+      "url": "https://unstop.com/jobs/software-engineer-avr-software-private-limited-1865490",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-15",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-29",
       "tier": 3,
       "source": "unstop:search",
       "sourceLabel": "Unstop — paid internships",
       "odds": "Moderate",
-      "oddsScore": 48,
+      "oddsScore": 45,
       "oddsReasons": [
         "- No direct overlap with his core stack",
-        "+ Remote-friendly"
+        "+ Paid role with a stated stipend"
       ],
       "category": "swe",
       "reputed": false,
       "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
       "leadWithTag": "fullstack/fintech",
-      "isNew": true,
+      "isNew": false,
       "status": "open",
       "closedAt": null
     },
     {
-      "id": "dcade671c07a51d4",
-      "company": "Aplite Info Solution Private Limited",
-      "role": "Senior Software Engineer – Salesforce Platform & AI",
-      "location": "Indore, Madhya Pradesh, India",
-      "locationBucket": "Other",
-      "stipend": null,
-      "url": "https://unstop.com/jobs/senior-software-engineer-salesforce-platform-ai-aplite-info-solution-private-limited-1870335",
-      "postedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
-      "deadline": "2026-12-31",
-      "tier": 3,
-      "source": "unstop:search",
-      "sourceLabel": "Unstop — paid internships",
-      "odds": "Reach",
-      "oddsScore": 20,
-      "oddsReasons": [
-        "- No direct overlap with his core stack",
-        "- Non-CS discipline"
-      ],
-      "category": "ai-ml",
-      "reputed": false,
-      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
-      "leadWithTag": "fullstack/fintech",
-      "isNew": true,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "3d0037017017ac1b",
-      "company": "PayPal",
-      "role": "Data Science Intern",
-      "location": "Chennai, Tamil Nadu, India",
-      "locationBucket": "Chennai",
-      "stipend": null,
-      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
-      "postedAt": "2026-12-15",
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
-      "deadline": null,
-      "tier": 1,
-      "source": "workday:paypal",
-      "sourceLabel": "PayPal (Workday)",
-      "odds": "Moderate",
-      "oddsScore": 56,
-      "oddsReasons": [
-        "+ Data science / analytics (K Labs, real govt data)",
-        "- PayPal has a high hiring bar",
-        "+ Chennai — home city, no relocation friction"
-      ],
-      "category": "data",
-      "reputed": true,
-      "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
-      "leadWithTag": "DS",
-      "isNew": true,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "025adda445cee2a8",
-      "company": "Naismith Innovations",
+      "id": "f3cc0524b6b42698",
+      "company": "Zenotalent",
       "role": "Data Analytics Internship",
       "location": "Remote, India",
       "locationBucket": "Remote",
-      "stipend": "₹12000–12000",
-      "url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
+      "stipend": "₹35000–35000",
+      "url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
       "postedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
-      "deadline": "2026-12-30",
+      "firstSeenAt": "2026-10-29",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-31",
       "tier": 3,
       "source": "unstop:search",
       "sourceLabel": "Unstop — paid internships",
@@ -216,7 +307,7 @@
       "url": "https://unstop.com/jobs/net-full-stack-developer-t9-gic-1849903",
       "postedAt": "2026-12-17",
       "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": "2026-12-22",
       "tier": 3,
       "source": "unstop:search",
@@ -236,31 +327,113 @@
       "closedAt": null
     },
     {
-      "id": "ed6d0c346e50d87a",
-      "company": "Prexora Media",
-      "role": "AI Engineer Internship",
-      "location": "Remote, India",
-      "locationBucket": "Remote",
-      "stipend": "₹2000–5000",
-      "url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
-      "postedAt": "2026-12-17",
+      "id": "6cba242761d870db",
+      "company": "Uncle Sam Tours",
+      "role": "Full Stack Development",
+      "location": "Hyderabad",
+      "locationBucket": "Other",
+      "stipend": null,
+      "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-hyderabad-at-uncle-sam-tours1797508603",
+      "postedAt": null,
       "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
-      "deadline": "2026-12-30",
+      "lastSeenAt": "2026-12-18",
+      "deadline": null,
       "tier": 3,
-      "source": "unstop:search",
-      "sourceLabel": "Unstop — paid internships",
+      "source": "internshala:3",
+      "sourceLabel": "Internshala — computer science — work from home p2",
       "odds": "Moderate",
-      "oddsScore": 51,
+      "oddsScore": 63,
       "oddsReasons": [
-        "- No direct overlap with his core stack",
-        "+ Remote-friendly",
-        "+ Paid role with a stated stipend"
+        "+ Full-stack React/Next.js/TS (PDS Global, production)"
       ],
-      "category": "ai-ml",
+      "category": "swe",
       "reputed": false,
       "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
       "leadWithTag": "fullstack/fintech",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "3d58c105490e8127",
+      "company": "Amgen",
+      "role": "Undergrad Intern Commercial Data Science",
+      "location": "India",
+      "locationBucket": "Other",
+      "stipend": null,
+      "url": "https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/India---Hyderabad/Undergrad-Intern-Commercial-Data-Science_R-263911",
+      "postedAt": "2026-12-17",
+      "firstSeenAt": "2026-12-11",
+      "lastSeenAt": "2026-12-18",
+      "deadline": null,
+      "tier": 2,
+      "source": "tracker:ai",
+      "sourceLabel": "speedyapply 2027 AI — INTERN_INTL",
+      "odds": "Moderate",
+      "oddsScore": 61,
+      "oddsReasons": [
+        "+ Data science / analytics (K Labs, real govt data)"
+      ],
+      "category": "data",
+      "reputed": false,
+      "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
+      "leadWithTag": "DS",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "517eaa0d10c15ced",
+      "company": "Marsh McLennan",
+      "role": "Intern - Data Science",
+      "location": "Mumbai, India",
+      "locationBucket": "Other",
+      "stipend": null,
+      "url": "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Mumbai---Hiranandani/Intern---Data-Science_R_372795",
+      "postedAt": "2026-12-17",
+      "firstSeenAt": "2026-11-25",
+      "lastSeenAt": "2026-12-18",
+      "deadline": null,
+      "tier": 2,
+      "source": "tracker:ai",
+      "sourceLabel": "speedyapply 2027 AI — INTERN_INTL",
+      "odds": "Moderate",
+      "oddsScore": 61,
+      "oddsReasons": [
+        "+ Data science / analytics (K Labs, real govt data)"
+      ],
+      "category": "data",
+      "reputed": true,
+      "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
+      "leadWithTag": "DS",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "ad3aeff8534dfb4d",
+      "company": "Marsh McLennan",
+      "role": "Intern - Data Science",
+      "location": "Mumbai - Hiranandani",
+      "locationBucket": "Other",
+      "stipend": null,
+      "url": "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Mumbai---Hiranandani/Intern---Data-Science_R_372795",
+      "postedAt": "2026-12-17",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-17",
+      "deadline": null,
+      "tier": 3,
+      "source": "board:workday:mmc-mmc",
+      "sourceLabel": "Marsh McLennan (workday)",
+      "odds": "Moderate",
+      "oddsScore": 61,
+      "oddsReasons": [
+        "+ Data science / analytics (K Labs, real govt data)"
+      ],
+      "category": "data",
+      "reputed": true,
+      "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
+      "leadWithTag": "DS",
       "isNew": false,
       "status": "open",
       "closedAt": null
@@ -275,7 +448,7 @@
       "url": "https://unstop.com/jobs/software-engineer-unscene-1867452",
       "postedAt": "2026-12-17",
       "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": "2026-12-30",
       "tier": 3,
       "source": "unstop:search",
@@ -296,54 +469,25 @@
       "closedAt": null
     },
     {
-      "id": "2b9bc1e8d8054afb",
-      "company": "CareSource",
-      "role": "2027 Summer Internship Program - AI Healthcare Operations",
-      "location": "Remote",
+      "id": "7107a987af2b5cbf",
+      "company": "VIJINDRA TECHNOLOGIES (OPC) PRIVATE LIMITED",
+      "role": "Software Engineer",
+      "location": "Remote, India",
       "locationBucket": "Remote",
       "stipend": null,
-      "url": "https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+      "url": "https://unstop.com/jobs/software-engineer-vijindra-technologies-opc-private-limited-1870345",
       "postedAt": "2026-12-17",
-      "firstSeenAt": "2026-10-31",
-      "lastSeenAt": "2026-12-17",
-      "deadline": null,
-      "tier": 2,
-      "source": "tracker:ai",
-      "sourceLabel": "speedyapply 2027 AI — INTERN_INTL",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-20",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
       "odds": "Moderate",
       "oddsScore": 48,
       "oddsReasons": [
         "- No direct overlap with his core stack",
         "+ Remote-friendly"
-      ],
-      "category": "ai-ml",
-      "reputed": false,
-      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
-      "leadWithTag": "fullstack/fintech",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "8c1fcaff9c6f2eb8",
-      "company": "Mellow Vault",
-      "role": "Node.js Developer",
-      "location": "Noida, Uttar Pradesh, India",
-      "locationBucket": "Other",
-      "stipend": "₹300000–400000",
-      "url": "https://unstop.com/jobs/nodejs-developer-mellow-vault-1867678",
-      "postedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
-      "deadline": "2026-12-30",
-      "tier": 3,
-      "source": "unstop:search",
-      "sourceLabel": "Unstop — paid internships",
-      "odds": "Moderate",
-      "oddsScore": 45,
-      "oddsReasons": [
-        "- No direct overlap with his core stack",
-        "+ Paid role with a stated stipend"
       ],
       "category": "swe",
       "reputed": false,
@@ -363,7 +507,7 @@
       "url": "https://unstop.com/jobs/software-development-engineer-ii-yourdost-1867336",
       "postedAt": "2026-12-17",
       "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": "2026-12-19",
       "tier": 3,
       "source": "unstop:search",
@@ -383,6 +527,93 @@
       "closedAt": null
     },
     {
+      "id": "8c1fcaff9c6f2eb8",
+      "company": "Mellow Vault",
+      "role": "Node.js Developer",
+      "location": "Noida, Uttar Pradesh, India",
+      "locationBucket": "Other",
+      "stipend": "₹300000–400000",
+      "url": "https://unstop.com/jobs/nodejs-developer-mellow-vault-1867678",
+      "postedAt": "2026-12-17",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-30",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Moderate",
+      "oddsScore": 45,
+      "oddsReasons": [
+        "- No direct overlap with his core stack",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "dcade671c07a51d4",
+      "company": "Aplite Info Solution Private Limited",
+      "role": "Senior Software Engineer – Salesforce Platform & AI",
+      "location": "Indore, Madhya Pradesh, India",
+      "locationBucket": "Other",
+      "stipend": null,
+      "url": "https://unstop.com/jobs/senior-software-engineer-salesforce-platform-ai-aplite-info-solution-private-limited-1870335",
+      "postedAt": "2026-12-17",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
+      "deadline": "2026-12-31",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Reach",
+      "oddsScore": 20,
+      "oddsReasons": [
+        "- No direct overlap with his core stack",
+        "- Non-CS discipline"
+      ],
+      "category": "ai-ml",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "2b9bc1e8d8054afb",
+      "company": "CareSource",
+      "role": "2027 Summer Internship Program - AI Healthcare Operations",
+      "location": "Remote",
+      "locationBucket": "Remote",
+      "stipend": null,
+      "url": "https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+      "postedAt": "2026-12-16",
+      "firstSeenAt": "2026-10-31",
+      "lastSeenAt": "2026-12-18",
+      "deadline": null,
+      "tier": 2,
+      "source": "tracker:ai",
+      "sourceLabel": "speedyapply 2027 AI — INTERN_INTL",
+      "odds": "Moderate",
+      "oddsScore": 48,
+      "oddsReasons": [
+        "- No direct overlap with his core stack",
+        "+ Remote-friendly"
+      ],
+      "category": "ai-ml",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
       "id": "c61a9a72507c1f15",
       "company": "Salesforce",
       "role": "Summer 2027 Intern - Software Engineer",
@@ -390,9 +621,9 @@
       "locationBucket": "Other",
       "stipend": null,
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
-      "postedAt": "2026-12-17",
+      "postedAt": "2026-12-16",
       "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 2,
       "source": "tracker:swe",
@@ -419,9 +650,9 @@
       "locationBucket": "Other",
       "stipend": null,
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256",
-      "postedAt": "2026-12-16",
+      "postedAt": "2026-12-15",
       "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 2,
       "source": "tracker:ai",
@@ -448,9 +679,9 @@
       "locationBucket": "Remote",
       "stipend": null,
       "url": "https://path.wd1.myworkdayjobs.com/en-US/external/job/India-Remote-New-Delhi/Data-Analytics---AI-Intern--Monitoring---Evaluation-_JR3017",
-      "postedAt": "2026-12-16",
+      "postedAt": "2026-12-15",
       "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 2,
       "source": "tracker:ai",
@@ -470,6 +701,36 @@
       "closedAt": null
     },
     {
+      "id": "3d0037017017ac1b",
+      "company": "PayPal",
+      "role": "Data Science Intern",
+      "location": "Chennai, Tamil Nadu, India",
+      "locationBucket": "Chennai",
+      "stipend": null,
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+      "postedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
+      "deadline": null,
+      "tier": 1,
+      "source": "workday:paypal",
+      "sourceLabel": "PayPal (Workday)",
+      "odds": "Moderate",
+      "oddsScore": 56,
+      "oddsReasons": [
+        "+ Data science / analytics (K Labs, real govt data)",
+        "- PayPal has a high hiring bar",
+        "+ Chennai — home city, no relocation friction"
+      ],
+      "category": "data",
+      "reputed": true,
+      "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
+      "leadWithTag": "DS",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
       "id": "6b2f216f7f25487c",
       "company": "PayPal",
       "role": "Data Science Intern",
@@ -477,9 +738,9 @@
       "locationBucket": "Chennai",
       "stipend": null,
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
-      "postedAt": "2026-12-16",
+      "postedAt": "2026-12-15",
       "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 2,
       "source": "tracker:ai",
@@ -507,9 +768,9 @@
       "locationBucket": "Remote",
       "stipend": null,
       "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
-      "postedAt": "2026-12-16",
+      "postedAt": "2026-12-15",
       "firstSeenAt": "2026-10-03",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 2,
       "source": "tracker:swe",
@@ -536,9 +797,9 @@
       "locationBucket": "Other",
       "stipend": null,
       "url": "https://apply.workable.com/seekho/j/7B13E288CD/",
-      "postedAt": "2026-12-16",
+      "postedAt": "2026-12-15",
       "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 2,
       "source": "tracker:ai",
@@ -566,7 +827,7 @@
       "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-divyasree-real-estate-developers-private-limited1797069603",
       "postedAt": null,
       "firstSeenAt": "2026-12-13",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -594,7 +855,7 @@
       "url": "https://internshala.com/internship/detail/android-app-development-internship-in-bangalore-at-dragonz-tech1796625702",
       "postedAt": null,
       "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -622,7 +883,7 @@
       "url": "https://internshala.com/internship/detail/software-development-internship-in-bangalore-at-prisim1796815229",
       "postedAt": null,
       "firstSeenAt": "2026-12-10",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -650,7 +911,7 @@
       "url": "https://freshersdunia.in/zebra-technologies-internship-2027/",
       "postedAt": null,
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 4,
       "source": "newsletter:freshersdunia",
@@ -678,7 +939,7 @@
       "url": "https://internshala.com/internship/detail/data-and-ai-intern-internship-in-bangalore-at-nusynth-technologies1796197295",
       "postedAt": null,
       "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:12",
@@ -706,7 +967,7 @@
       "url": "https://internshala.com/internship/detail/machine-learning-internship-in-chennai-at-nafter-web-technolgies1796219316",
       "postedAt": null,
       "firstSeenAt": "2026-12-03",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:12",
@@ -736,7 +997,7 @@
       "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-chennai-at-cosgrid-systems-private-limited1796266899",
       "postedAt": null,
       "firstSeenAt": "2026-12-03",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:0",
@@ -765,7 +1026,7 @@
       "url": "https://internshala.com/internship/detail/part-time-full-stack-development-internship-in-chennai-at-thanvix-ai-solutions1796193406",
       "postedAt": null,
       "firstSeenAt": "2026-12-03",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -794,7 +1055,7 @@
       "url": "https://internshala.com/internship/detail/ai-solutions-internship-in-chennai-at-jagra-technologies1796207917",
       "postedAt": null,
       "firstSeenAt": "2026-12-03",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:8",
@@ -823,7 +1084,7 @@
       "url": "https://internshala.com/internship/detail/software-development-internship-in-bangalore-at-bandhan-technologies1796107860",
       "postedAt": null,
       "firstSeenAt": "2026-12-02",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -842,35 +1103,6 @@
       "closedAt": null
     },
     {
-      "id": "4f50844678d88b41",
-      "company": "Sparkz Strategies LLP",
-      "role": "AI & Machine Learning Developer",
-      "location": "Chennai, India",
-      "locationBucket": "Chennai",
-      "stipend": null,
-      "url": "https://internshala.com/internship/detail/ai-machine-learning-developer-internship-in-multiple-locations-at-sparkz-strategies-llp1795760020",
-      "postedAt": null,
-      "firstSeenAt": "2026-12-01",
-      "lastSeenAt": "2026-12-17",
-      "deadline": null,
-      "tier": 3,
-      "source": "internshala:4",
-      "sourceLabel": "Internshala — software development — Chennai",
-      "odds": "Strong",
-      "oddsScore": 71,
-      "oddsReasons": [
-        "+ Data science / analytics (K Labs, real govt data)",
-        "+ Chennai — home city, no relocation friction"
-      ],
-      "category": "ai-ml",
-      "reputed": false,
-      "leadWith": "SEVA + Calibration at Scale (4 papers)",
-      "leadWithTag": "research",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
       "id": "714807f4961ebba6",
       "company": "Bharath Group",
       "role": "Software Development",
@@ -880,7 +1112,7 @@
       "url": "https://internshala.com/internship/detail/software-development-internship-in-bangalore-at-bharath-group1796015281",
       "postedAt": null,
       "firstSeenAt": "2026-11-30",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -908,7 +1140,7 @@
       "url": "https://internshala.com/internship/detail/software-development-internship-in-bangalore-at-techmiss-three-technology1795779626",
       "postedAt": null,
       "firstSeenAt": "2026-11-29",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -936,7 +1168,7 @@
       "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-chennai-at-energy-alternatives-india1795755456",
       "postedAt": null,
       "firstSeenAt": "2026-11-27",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:0",
@@ -965,7 +1197,7 @@
       "url": "https://internshala.com/internship/detail/part-time-web-development-internship-in-bangalore-at-flexi-roundtables--top-1-leaders1795662168",
       "postedAt": null,
       "firstSeenAt": "2026-11-27",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -993,7 +1225,7 @@
       "url": "https://internshala.com/internship/detail/devops-intern-internship-in-bangalore-at-eroei-tech-private-limited1795593338",
       "postedAt": null,
       "firstSeenAt": "2026-11-26",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -1002,34 +1234,6 @@
       "oddsScore": 42,
       "oddsReasons": [
         "- No direct overlap with his core stack"
-      ],
-      "category": "swe",
-      "reputed": false,
-      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
-      "leadWithTag": "fullstack/fintech",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "3d550a1f9d1d4507",
-      "company": "Yardstick",
-      "role": "Full Stack Development",
-      "location": "Bangalore",
-      "locationBucket": "Other",
-      "stipend": null,
-      "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-yardstick1795380853",
-      "postedAt": null,
-      "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-17",
-      "deadline": null,
-      "tier": 3,
-      "source": "internshala:4",
-      "sourceLabel": "Internshala — software development — Chennai",
-      "odds": "Moderate",
-      "oddsScore": 63,
-      "oddsReasons": [
-        "+ Full-stack React/Next.js/TS (PDS Global, production)"
       ],
       "category": "swe",
       "reputed": false,
@@ -1079,7 +1283,7 @@
       "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-chennai-at-farm-shaala1795185998",
       "postedAt": null,
       "firstSeenAt": "2026-11-21",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -1108,7 +1312,7 @@
       "url": "https://internshala.com/internship/detail/data-science-internship-in-chennai-at-career-solutions1795157518",
       "postedAt": null,
       "firstSeenAt": "2026-11-20",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:8",
@@ -1137,7 +1341,7 @@
       "url": "https://internshala.com/internship/detail/devops-internship-in-bangalore-at-ziptrrip1794974522",
       "postedAt": null,
       "firstSeenAt": "2026-11-19",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -1165,7 +1369,7 @@
       "url": "https://freshersdunia.in/paypal-internship-drive-2027/",
       "postedAt": null,
       "firstSeenAt": "2026-11-12",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 4,
       "source": "newsletter:freshersdunia",
@@ -1196,11 +1400,11 @@
       "url": "https://internshala.com/internship/detail/aws-devops-engineer-internship-in-bangalore-at-bxp-support-and-solutions-private-limited1794170711",
       "postedAt": null,
       "firstSeenAt": "2026-11-09",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
-      "source": "internshala:4",
-      "sourceLabel": "Internshala — software development — Chennai",
+      "source": "internshala:40",
+      "sourceLabel": "Internshala — cyber security — Chennai",
       "odds": "Moderate",
       "oddsScore": 42,
       "oddsReasons": [
@@ -1224,7 +1428,7 @@
       "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-eulerq-software-private-limited1796032424",
       "postedAt": null,
       "firstSeenAt": "2026-10-18",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -1252,7 +1456,7 @@
       "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-bangalore-at-proglobal-software-private-limited1795337177",
       "postedAt": null,
       "firstSeenAt": "2026-10-05",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:4",
@@ -1280,7 +1484,7 @@
       "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
       "postedAt": "2026-09-21",
       "firstSeenAt": "2026-10-19",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "board:lever:hevodata",
@@ -1310,7 +1514,7 @@
       "url": "https://freshersdunia.in/rubrik-winter-mega-hiring-interns-2026/",
       "postedAt": null,
       "firstSeenAt": "2026-09-08",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 4,
       "source": "newsletter:freshersdunia",
@@ -1338,7 +1542,7 @@
       "url": "https://freshersdunia.in/ge-aerospace-internship-2026/",
       "postedAt": null,
       "firstSeenAt": "2026-09-05",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 4,
       "source": "newsletter:freshersdunia",
@@ -1357,64 +1561,6 @@
       "closedAt": null
     },
     {
-      "id": "31c4e3504f808f64",
-      "company": "InAmigos Foundation",
-      "role": "AI & Machine Learning",
-      "location": "Work From Home, Remote",
-      "locationBucket": "Remote",
-      "stipend": null,
-      "url": "https://internshala.com/internship/detail/work-from-home-ai-machine-learning-internship-at-inamigos-foundation1797496084",
-      "postedAt": null,
-      "firstSeenAt": "2026-08-26",
-      "lastSeenAt": "2026-12-17",
-      "deadline": null,
-      "tier": 3,
-      "source": "internshala:1",
-      "sourceLabel": "Internshala — computer science — work from home",
-      "odds": "Strong",
-      "oddsScore": 67,
-      "oddsReasons": [
-        "+ Data science / analytics (K Labs, real govt data)",
-        "+ Remote-friendly"
-      ],
-      "category": "ai-ml",
-      "reputed": false,
-      "leadWith": "SEVA + Calibration at Scale (4 papers)",
-      "leadWithTag": "research",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "ad5cecfebdbe7505",
-      "company": "InAmigos Foundation",
-      "role": "AI Data Analytics",
-      "location": "Work From Home, Remote",
-      "locationBucket": "Remote",
-      "stipend": null,
-      "url": "https://internshala.com/internship/detail/work-from-home-ai-data-analytics-internship-at-inamigos-foundation1797496052",
-      "postedAt": null,
-      "firstSeenAt": "2026-08-25",
-      "lastSeenAt": "2026-12-17",
-      "deadline": null,
-      "tier": 3,
-      "source": "internshala:1",
-      "sourceLabel": "Internshala — computer science — work from home",
-      "odds": "Strong",
-      "oddsScore": 67,
-      "oddsReasons": [
-        "+ Data science / analytics (K Labs, real govt data)",
-        "+ Remote-friendly"
-      ],
-      "category": "ai-ml",
-      "reputed": false,
-      "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
-      "leadWithTag": "DS",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
       "id": "c48b6d165d77fd26",
       "company": "Career Solutions",
       "role": "Machine Learning",
@@ -1424,7 +1570,7 @@
       "url": "https://internshala.com/internship/detail/part-time-machine-learning-internship-in-chennai-at-career-solutions1797306051",
       "postedAt": null,
       "firstSeenAt": "2026-08-22",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:8",
@@ -1453,7 +1599,7 @@
       "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-chennai-at-career-solutions1797249445",
       "postedAt": null,
       "firstSeenAt": "2026-08-21",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "internshala:0",
@@ -1482,7 +1628,7 @@
       "url": "https://freshersdunia.in/philips-internship-2026/",
       "postedAt": null,
       "firstSeenAt": "2026-08-19",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 4,
       "source": "newsletter:freshersdunia",
@@ -1510,7 +1656,7 @@
       "url": "https://freshersdunia.in/cisco-software-engineer-summer-internship-2026/",
       "postedAt": null,
       "firstSeenAt": "2026-08-19",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 4,
       "source": "newsletter:freshersdunia",
@@ -1539,7 +1685,7 @@
       "url": "https://freshersdunia.in/salesforce-off-campus-internship-2026/",
       "postedAt": null,
       "firstSeenAt": "2026-08-19",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 4,
       "source": "newsletter:freshersdunia",
@@ -1569,7 +1715,7 @@
       "url": "https://jobs.lever.co/oddin/f6683592-7ff8-4c0a-86dd-8b0d36d3207d",
       "postedAt": "2026-03-04",
       "firstSeenAt": "2026-08-20",
-      "lastSeenAt": "2026-12-17",
+      "lastSeenAt": "2026-12-18",
       "deadline": null,
       "tier": 3,
       "source": "board:lever:oddin",
@@ -1605,32 +1751,20 @@
       "error": "HTTP 403 Forbidden"
     },
     {
-      "source": "workday:nvidia",
-      "sourceLabel": "NVIDIA (Workday)",
-      "tier": 1,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "workday:adobe",
-      "sourceLabel": "Adobe (Workday)",
-      "tier": 1,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "workday:intel",
-      "sourceLabel": "Intel (Workday)",
-      "tier": 1,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "workday:ms",
-      "sourceLabel": "Morgan Stanley (Workday)",
+      "source": "workday:target",
+      "sourceLabel": "Target (Workday)",
       "tier": 1,
       "error": "HTTP 429 Too Many Requests"
     },
     {
       "source": "board:workday:abb-external_career_page",
       "sourceLabel": "ABB (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:abbott-abbottcareers",
+      "sourceLabel": "Abbott (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1659,6 +1793,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:wgl-altagas",
+      "sourceLabel": "AltaGas (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:myhrabc-global",
       "sourceLabel": "AmerisourceBergen (workday)",
       "tier": 3,
@@ -1673,6 +1813,12 @@
     {
       "source": "board:workday:amat-external",
       "sourceLabel": "Applied Materials (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:aptiv-aptiv_careers",
+      "sourceLabel": "Aptiv (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1713,6 +1859,12 @@
       "error": "HTTP 404 Not Found"
     },
     {
+      "source": "board:workday:autodesk-ext",
+      "sourceLabel": "Autodesk (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:dealertire-ami",
       "sourceLabel": "Automated Media (workday)",
       "tier": 3,
@@ -1731,6 +1883,18 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:avnet-external",
+      "sourceLabel": "Avnet (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:bakerhughes-bakerhughes",
+      "sourceLabel": "Baker Hughes (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:bmo-external",
       "sourceLabel": "Bank of Montreal (workday)",
       "tier": 3,
@@ -1739,6 +1903,12 @@
     {
       "source": "board:workday:barclays-external_career_site_barclays",
       "sourceLabel": "Barclays (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:bbva-bbva",
+      "sourceLabel": "BBVA (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1761,6 +1931,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:jda-jda_careers",
+      "sourceLabel": "Blue Yonder (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:bbh-bbh",
       "sourceLabel": "Brown Brothers Harriman (workday)",
       "tier": 3,
@@ -1777,6 +1953,18 @@
       "sourceLabel": "Buyers Edge Platform (greenhouse)",
       "tier": 3,
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "board:workday:cadence-external_careers",
+      "sourceLabel": "Cadence (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:calix-externalinternational",
+      "sourceLabel": "Calix (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "source": "board:workday:cambiumlearning-camb",
@@ -1797,12 +1985,6 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:centific-centific_global",
-      "sourceLabel": "Centific (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:cerved-cerved",
       "sourceLabel": "Cerved (workday)",
       "tier": 3,
@@ -1815,26 +1997,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:clarioclinical-clarioclinical_careers",
-      "sourceLabel": "Clario (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:cnx-external_global",
       "sourceLabel": "CNX (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:copeland-copeland_external_careers_page",
-      "sourceLabel": "Copeland (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:costar-costarcareers",
-      "sourceLabel": "CoStar Group (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1847,18 +2011,6 @@
     {
       "source": "board:workday:csgi-csgcareers",
       "sourceLabel": "CSG (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:cvshealth-cvs_health_careers",
-      "sourceLabel": "CVS Health (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:damen-damen_careers",
-      "sourceLabel": "Damen Shiprepair Harlingen (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1881,8 +2033,26 @@
       "error": "HTTP 404 Not Found"
     },
     {
+      "source": "board:workday:dow-externalcareers",
+      "sourceLabel": "Dow (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:draftkings-employee_referral_portal",
       "sourceLabel": "DraftKings (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:dxctechnology-dxcjobs",
+      "sourceLabel": "DXC Technology (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:ecolab-ecolab_external",
+      "sourceLabel": "Ecolab (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1905,14 +2075,14 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:epicorsoftware-epicorjobs",
-      "sourceLabel": "Epicor (workday)",
+      "source": "board:workday:hrhub-euronext_career_page",
+      "sourceLabel": "Euronext (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:hrhub-euronext_career_page",
-      "sourceLabel": "Euronext (workday)",
+      "source": "board:workday:evergreenix-external-careers2",
+      "sourceLabel": "Everfox (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1925,6 +2095,18 @@
     {
       "source": "board:workday:fmr-targeted",
       "sourceLabel": "Fidelity Investments (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:fis-searchjobs",
+      "sourceLabel": "FIS (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:fiserv-ext",
+      "sourceLabel": "Fiserv (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1959,6 +2141,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:gehc-gehc_externalsite",
+      "sourceLabel": "GE HealthCare (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:gevernova-only_confidential_executive_recruiting",
       "sourceLabel": "GE Vernova (workday)",
       "tier": 3,
@@ -1967,6 +2155,12 @@
     {
       "source": "board:workday:gea-geacareers",
       "sourceLabel": "GEA (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:tsys-tsys",
+      "sourceLabel": "Global Payments (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2013,8 +2207,26 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:hlb-hlbcareers",
-      "sourceLabel": "Hong Leong Bank (workday)",
+      "source": "board:workday:hitachi-hitachi",
+      "sourceLabel": "Hitachi (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:hp-exteu-ac-careersite",
+      "sourceLabel": "HP (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:huntsman-huntsman",
+      "sourceLabel": "Huntsman (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:synnex-hyvecareers",
+      "sourceLabel": "Hyve Solutions (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2043,8 +2255,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:jabil-jabil_careers",
+      "sourceLabel": "Jabil (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:jj-jj",
       "sourceLabel": "Johnson & Johnson (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:jci-jci",
+      "sourceLabel": "Johnson Controls (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2079,8 +2303,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:logicalis-logicaliscareers",
-      "sourceLabel": "Logicalis (workday)",
+      "source": "board:workday:lnw-lightwonderexternalcareers",
+      "sourceLabel": "Light & Wonder (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2103,14 +2327,14 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:mango-mango_work_your_passion",
-      "sourceLabel": "Mango (workday)",
+      "source": "board:workday:manulife-mfcjh_jobs",
+      "sourceLabel": "Manulife (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:manulife-mfcjh_jobs",
-      "sourceLabel": "Manulife (workday)",
+      "source": "board:workday:mmc-mmc",
+      "sourceLabel": "Marsh McLennan (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2235,12 +2459,6 @@
       "error": "HTTP 404 Not Found"
     },
     {
-      "source": "board:workday:pluxee-pluxee_career_site",
-      "sourceLabel": "Pluxee (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:pnc-external",
       "sourceLabel": "PNC (workday)",
       "tier": 3,
@@ -2253,20 +2471,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:investpsp-psp_careers",
-      "sourceLabel": "PSP (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:ptc-ptc",
       "sourceLabel": "PTC (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:puma-jobs_at_puma",
-      "sourceLabel": "Puma (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2277,20 +2483,26 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:qualifacts-qualifacts_external_careers",
+      "sourceLabel": "Qualifacts (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:r1rcm-r1rcm",
       "sourceLabel": "R1 RCM (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:rakuten-kobo",
-      "sourceLabel": "Rakuten Kobo (workday)",
+      "source": "board:workday:rbc-rbcearlytalent1",
+      "sourceLabel": "RBC - Royal Bank of Canada (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:rbc-rbcearlytalent1",
-      "sourceLabel": "RBC - Royal Bank of Canada (workday)",
+      "source": "board:workday:reliaquest-reliaquest_careers",
+      "sourceLabel": "ReliaQuest (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2305,6 +2517,12 @@
       "sourceLabel": "Renault (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workable:robusta",
+      "sourceLabel": "robusta (workable)",
+      "tier": 3,
+      "error": "HTTP 404 Not Found"
     },
     {
       "source": "board:workday:roche-roche-ext",
@@ -2325,8 +2543,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:rbc-rbcglobal1",
-      "sourceLabel": "Royal Bank of Canada (workday)",
+      "source": "board:workday:rsm-rsmcareers",
+      "sourceLabel": "RSM (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2355,14 +2573,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:synchronyfinancial-university",
-      "sourceLabel": "Synchrony Bank (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:sysco-syscocareers",
-      "sourceLabel": "Sysco (workday)",
+      "source": "board:workday:statestreet-global",
+      "sourceLabel": "State Street (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2403,12 +2615,6 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:thermofisher-thermofishercareers",
-      "sourceLabel": "Thermo Fisher Scientific (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:thomsonreuters-external_career_site",
       "sourceLabel": "Thomson Reuters (workday)",
       "tier": 3,
@@ -2421,8 +2627,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:transunion-transunion",
+      "sourceLabel": "TransUnion (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:trendmicro-external",
       "sourceLabel": "Trend Micro (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:trimble-trimblecareers",
+      "sourceLabel": "Trimble (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2447,6 +2665,12 @@
     {
       "source": "board:workday:cgg-viridiencareers",
       "sourceLabel": "Viridien (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:warnerbros-global",
+      "sourceLabel": "Warner Bros. Discovery (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2494,10 +2718,10 @@
     }
   ],
   "stats": {
-    "totalRoles": 55,
-    "newThisRun": 6,
-    "sourcesOk": 330,
-    "sourcesFailed": 150,
+    "totalRoles": 60,
+    "newThisRun": 7,
+    "sourcesOk": 317,
+    "sourcesFailed": 163,
     "closedTracked": 0
   }
 }
