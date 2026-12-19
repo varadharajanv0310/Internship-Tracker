@@ -1,8 +1,67 @@
 {
-  "generatedAt": "2026-12-19T05:34:57.598Z",
+  "generatedAt": "2026-12-19T12:40:12.677Z",
   "runDate": "2026-12-19",
   "baselineRun": false,
   "roles": [
+    {
+      "id": "58ad6da4e758d8a4",
+      "company": "Research Engine",
+      "role": "Front End Developer Internshipship",
+      "location": "Remote, India",
+      "locationBucket": "Remote",
+      "stipend": "₹7000–7000",
+      "url": "https://unstop.com/internships/front-end-developer-internshipship-research-engine-1874259",
+      "postedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-19",
+      "lastSeenAt": "2026-12-19",
+      "deadline": "2027-01-02",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Strong",
+      "oddsScore": 72,
+      "oddsReasons": [
+        "+ Full-stack React/Next.js/TS (PDS Global, production)",
+        "+ Remote-friendly",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "b8f73e297b578574",
+      "company": "Singularis Software Technologies",
+      "role": "AI Developer Internship",
+      "location": "Cochin, Kerala, India",
+      "locationBucket": "Other",
+      "stipend": "₹5000–5000",
+      "url": "https://unstop.com/internships/ai-developer-internship-singularis-software-technologies-1874326",
+      "postedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-19",
+      "lastSeenAt": "2026-12-19",
+      "deadline": "2027-01-02",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Moderate",
+      "oddsScore": 45,
+      "oddsReasons": [
+        "- No direct overlap with his core stack",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "ai-ml",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
     {
       "id": "10b1cf0682bf8d51",
       "company": "Orvionar Tech",
@@ -28,37 +87,7 @@
       "reputed": false,
       "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
       "leadWithTag": "DS",
-      "isNew": true,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "635cf07058670bb5",
-      "company": "PrepLinc AI",
-      "role": "Software Development Engineer",
-      "location": "Remote, India",
-      "locationBucket": "Remote",
-      "stipend": "₹16000–25000",
-      "url": "https://unstop.com/internships/software-development-engineer-preplinc-ai-1873721",
-      "postedAt": "2026-12-19",
-      "firstSeenAt": "2026-12-19",
-      "lastSeenAt": "2026-12-19",
-      "deadline": "2027-01-02",
-      "tier": 3,
-      "source": "unstop:search",
-      "sourceLabel": "Unstop — paid internships",
-      "odds": "Moderate",
-      "oddsScore": 51,
-      "oddsReasons": [
-        "- No direct overlap with his core stack",
-        "+ Remote-friendly",
-        "+ Paid role with a stated stipend"
-      ],
-      "category": "swe",
-      "reputed": false,
-      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
-      "leadWithTag": "fullstack/fintech",
-      "isNew": true,
+      "isNew": false,
       "status": "open",
       "closedAt": null
     },
@@ -92,24 +121,25 @@
       "closedAt": null
     },
     {
-      "id": "9452d0ac5dd8cd55",
-      "company": "T9 GIC",
-      "role": ".NET Full Stack Developer",
-      "location": "Hyderabad, Telangana, India",
-      "locationBucket": "Other",
-      "stipend": "₹1400000–1600000",
-      "url": "https://unstop.com/jobs/net-full-stack-developer-t9-gic-1849903",
+      "id": "635cf07058670bb5",
+      "company": "PrepLinc AI",
+      "role": "Software Development Engineer",
+      "location": "Remote, India",
+      "locationBucket": "Remote",
+      "stipend": "₹16000–25000",
+      "url": "https://unstop.com/internships/software-development-engineer-preplinc-ai-1873721",
       "postedAt": "2026-12-19",
-      "firstSeenAt": "2026-11-24",
+      "firstSeenAt": "2026-12-19",
       "lastSeenAt": "2026-12-19",
-      "deadline": "2026-12-22",
+      "deadline": "2027-01-02",
       "tier": 3,
       "source": "unstop:search",
       "sourceLabel": "Unstop — paid internships",
-      "odds": "Strong",
-      "oddsScore": 66,
+      "odds": "Moderate",
+      "oddsScore": 51,
       "oddsReasons": [
-        "+ Full-stack React/Next.js/TS (PDS Global, production)",
+        "- No direct overlap with his core stack",
+        "+ Remote-friendly",
         "+ Paid role with a stated stipend"
       ],
       "category": "swe",
@@ -263,61 +293,30 @@
       "closedAt": null
     },
     {
-      "id": "cbb72e4cfcbe0c3e",
-      "company": "WoRisGo",
-      "role": "Generative AI Internship",
-      "location": "Remote, India",
-      "locationBucket": "Remote",
-      "stipend": "₹8000–10000",
-      "url": "https://unstop.com/internships/generative-ai-internship-worisgo-1871769",
-      "postedAt": "2026-12-18",
-      "firstSeenAt": "2026-12-18",
+      "id": "dcade671c07a51d4",
+      "company": "Aplite Info Solution Private Limited",
+      "role": "Senior Software Engineer – Salesforce Platform & AI",
+      "location": "Indore, Madhya Pradesh, India",
+      "locationBucket": "Other",
+      "stipend": null,
+      "url": "https://unstop.com/jobs/senior-software-engineer-salesforce-platform-ai-aplite-info-solution-private-limited-1870335",
+      "postedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-17",
       "lastSeenAt": "2026-12-19",
-      "deadline": "2027-01-01",
+      "deadline": "2026-12-31",
       "tier": 3,
       "source": "unstop:search",
       "sourceLabel": "Unstop — paid internships",
-      "odds": "Strong",
-      "oddsScore": 75,
+      "odds": "Reach",
+      "oddsScore": 20,
       "oddsReasons": [
-        "+ LLM / RAG / agents (WEB PILOT, SEVA, 4 papers)",
-        "+ Remote-friendly",
-        "+ Paid role with a stated stipend"
+        "- No direct overlap with his core stack",
+        "- Non-CS discipline"
       ],
       "category": "ai-ml",
       "reputed": false,
       "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
       "leadWithTag": "fullstack/fintech",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "343233c7474eec59",
-      "company": "Bharat Academix",
-      "role": "Data Science and Machine Learning Internship",
-      "location": "Bangalore, Karnataka / Chennai, Tamil Nadu / Delhi, Delhi / Hyderabad, Telangana, India",
-      "locationBucket": "Chennai",
-      "stipend": "₹35000–35000",
-      "url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
-      "postedAt": "2026-12-18",
-      "firstSeenAt": "2026-12-18",
-      "lastSeenAt": "2026-12-19",
-      "deadline": "2027-01-01",
-      "tier": 3,
-      "source": "unstop:search",
-      "sourceLabel": "Unstop — paid internships",
-      "odds": "Strong",
-      "oddsScore": 74,
-      "oddsReasons": [
-        "+ Data science / analytics (K Labs, real govt data)",
-        "+ Chennai — home city, no relocation friction",
-        "+ Paid role with a stated stipend"
-      ],
-      "category": "ai-ml",
-      "reputed": false,
-      "leadWith": "SEVA + Calibration at Scale (4 papers)",
-      "leadWithTag": "research",
       "isNew": false,
       "status": "open",
       "closedAt": null
@@ -412,47 +411,17 @@
       "closedAt": null
     },
     {
-      "id": "a420edd305e84c45",
-      "company": "SolvusAI Technologies",
-      "role": "AI Engineer Internship",
-      "location": "Bangalore, Karnataka, Remote",
+      "id": "de17a72e83747ead",
+      "company": "BestQ Software Private Limited",
+      "role": "Software Developer",
+      "location": "Remote, India",
       "locationBucket": "Remote",
-      "stipend": "₹8000–10000",
-      "url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
+      "stipend": "₹400000–600000",
+      "url": "https://unstop.com/jobs/software-developer-bestq-software-private-limited-1870989",
       "postedAt": "2026-12-18",
       "firstSeenAt": "2026-12-18",
       "lastSeenAt": "2026-12-19",
-      "deadline": "2027-01-01",
-      "tier": 3,
-      "source": "unstop:search",
-      "sourceLabel": "Unstop — paid internships",
-      "odds": "Moderate",
-      "oddsScore": 51,
-      "oddsReasons": [
-        "- No direct overlap with his core stack",
-        "+ Remote-friendly",
-        "+ Paid role with a stated stipend"
-      ],
-      "category": "ai-ml",
-      "reputed": false,
-      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
-      "leadWithTag": "fullstack/fintech",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "efa0099851b2fbf8",
-      "company": "Unscene",
-      "role": "Software Engineer",
-      "location": "Sion Mumbai, Maharashtra, Remote",
-      "locationBucket": "Remote",
-      "stipend": "₹420000–420000",
-      "url": "https://unstop.com/jobs/software-engineer-unscene-1867452",
-      "postedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-16",
-      "lastSeenAt": "2026-12-19",
-      "deadline": "2026-12-30",
+      "deadline": "2026-12-31",
       "tier": 3,
       "source": "unstop:search",
       "sourceLabel": "Unstop — paid internships",
@@ -491,35 +460,6 @@
       "oddsReasons": [
         "- No direct overlap with his core stack",
         "+ Remote-friendly"
-      ],
-      "category": "ai-ml",
-      "reputed": false,
-      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
-      "leadWithTag": "fullstack/fintech",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "dcade671c07a51d4",
-      "company": "Aplite Info Solution Private Limited",
-      "role": "Senior Software Engineer – Salesforce Platform & AI",
-      "location": "Indore, Madhya Pradesh, India",
-      "locationBucket": "Other",
-      "stipend": null,
-      "url": "https://unstop.com/jobs/senior-software-engineer-salesforce-platform-ai-aplite-info-solution-private-limited-1870335",
-      "postedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-19",
-      "deadline": "2026-12-31",
-      "tier": 3,
-      "source": "unstop:search",
-      "sourceLabel": "Unstop — paid internships",
-      "odds": "Reach",
-      "oddsScore": 20,
-      "oddsReasons": [
-        "- No direct overlap with his core stack",
-        "- Non-CS discipline"
       ],
       "category": "ai-ml",
       "reputed": false,
@@ -655,7 +595,7 @@
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
       "postedAt": "2026-12-15",
       "firstSeenAt": "2026-12-17",
-      "lastSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-19",
       "deadline": null,
       "tier": 1,
       "source": "workday:paypal",
@@ -800,8 +740,8 @@
       "lastSeenAt": "2026-12-19",
       "deadline": null,
       "tier": 3,
-      "source": "internshala:12",
-      "sourceLabel": "Internshala — machine learning — Chennai",
+      "source": "internshala:16",
+      "sourceLabel": "Internshala — artificial intelligence — Chennai",
       "odds": "Moderate",
       "oddsScore": 42,
       "oddsReasons": [
@@ -1253,6 +1193,35 @@
       "closedAt": null
     },
     {
+      "id": "e56cdb67084ed02d",
+      "company": "Alphanumeric Ideas Private Limited",
+      "role": "Full Stack Development",
+      "location": "Remote, India",
+      "locationBucket": "Remote",
+      "stipend": null,
+      "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-mohali-at-alphanumeric-ideas-private-limited1796793822",
+      "postedAt": null,
+      "firstSeenAt": "2026-10-23",
+      "lastSeenAt": "2026-12-19",
+      "deadline": null,
+      "tier": 3,
+      "source": "internshala:1",
+      "sourceLabel": "Internshala — computer science — work from home",
+      "odds": "Strong",
+      "oddsScore": 69,
+      "oddsReasons": [
+        "+ Full-stack React/Next.js/TS (PDS Global, production)",
+        "+ Remote-friendly"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
       "id": "60b65b1c0f9d5620",
       "company": "EulerQ Software Private Limited",
       "role": "Full Stack Development",
@@ -1543,32 +1512,32 @@
   ],
   "failures": [
     {
-      "source": "oracle:jpmorgan",
-      "sourceLabel": "JPMorgan Chase careers",
-      "tier": 1,
-      "error": "HTTP 302 Moved Temporarily"
-    },
-    {
       "source": "successfactors:sap",
       "sourceLabel": "SAP (SuccessFactors)",
       "tier": 1,
       "error": "HTTP 403 Forbidden"
     },
     {
-      "source": "workday:salesforce",
-      "sourceLabel": "Salesforce (Workday)",
-      "tier": 1,
-      "error": "HTTP 502 Bad Gateway"
-    },
-    {
-      "source": "workday:intel",
-      "sourceLabel": "Intel (Workday)",
+      "source": "workday:nvidia",
+      "sourceLabel": "NVIDIA (Workday)",
       "tier": 1,
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "workday:paypal",
-      "sourceLabel": "PayPal (Workday)",
+      "source": "workday:adobe",
+      "sourceLabel": "Adobe (Workday)",
+      "tier": 1,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "workday:target",
+      "sourceLabel": "Target (Workday)",
+      "tier": 1,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "workday:ms",
+      "sourceLabel": "Morgan Stanley (Workday)",
       "tier": 1,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1599,12 +1568,6 @@
     {
       "source": "board:workday:agilent-agilent_student_careers",
       "sourceLabel": "Agilent (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:ag-airbus",
-      "sourceLabel": "Airbus (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1717,8 +1680,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:biotechne-biotechne",
+      "sourceLabel": "Bio-Techne (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:blackrock-blackrock_professional",
       "sourceLabel": "BlackRock (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:jda-jda_careers",
+      "sourceLabel": "Blue Yonder (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1765,8 +1740,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:centific-centific_global",
-      "sourceLabel": "Centific (workday)",
+      "source": "board:workday:cat-caterpillarcareers",
+      "sourceLabel": "Caterpillar (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1783,14 +1758,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:clarioclinical-clarioclinical_careers",
-      "sourceLabel": "Clario (workday)",
+      "source": "board:workday:citi-2",
+      "sourceLabel": "Citi (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
       "source": "board:workday:cnx-external_global",
       "sourceLabel": "CNX (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:copeland-copeland_external_careers_page",
+      "sourceLabel": "Copeland (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1867,6 +1848,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:entrust-entrustcareers",
+      "sourceLabel": "Entrust (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:epicorsoftware-epicorjobs",
       "sourceLabel": "Epicor (workday)",
       "tier": 3,
@@ -1889,6 +1876,12 @@
       "sourceLabel": "Exadel (greenhouse)",
       "tier": 3,
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "board:workday:fmr-targeted",
+      "sourceLabel": "Fidelity Investments (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "source": "board:workday:fis-searchjobs",
@@ -1951,6 +1944,18 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:tsys-tsys",
+      "sourceLabel": "Global Payments (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:globalfoundries-external",
+      "sourceLabel": "GlobalFoundries (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:gsk-gskcareers",
       "sourceLabel": "GSK (workday)",
       "tier": 3,
@@ -1993,20 +1998,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:hlb-hlbcareers",
-      "sourceLabel": "Hong Leong Bank (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:hp-exteu-ac-careersite",
       "sourceLabel": "HP (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:huntsman-huntsman",
-      "sourceLabel": "Huntsman (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2017,14 +2010,14 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:infobip-infobipcareers",
-      "sourceLabel": "Infobip (workday)",
+      "source": "board:workday:iff-iff_careers",
+      "sourceLabel": "IFF (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:ing-icsgblcor",
-      "sourceLabel": "ING (workday)",
+      "source": "board:workday:infobip-infobipcareers",
+      "sourceLabel": "Infobip (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2035,14 +2028,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:jabil-jabil_careers",
+      "sourceLabel": "Jabil (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:jj-jj",
       "sourceLabel": "Johnson & Johnson (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:talentmanagementsolution-jonassoftwarecanada",
-      "sourceLabel": "Jonas Software (workday)",
+      "source": "board:workday:jci-jci",
+      "sourceLabel": "Johnson Controls (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2059,32 +2058,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:kyndryl-kyndrylprofessionalcareers",
-      "sourceLabel": "Kyndryl (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:leidos-external",
-      "sourceLabel": "Leidos (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:lnw-lightwonderexternalcareers",
-      "sourceLabel": "Light & Wonder (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:logicalis-logicaliscareers",
       "sourceLabel": "Logicalis (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:logitech-logitech",
-      "sourceLabel": "Logitech (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2095,26 +2070,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:magna-magna",
-      "sourceLabel": "Magna (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:mango-mango_work_your_passion",
       "sourceLabel": "Mango (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:manulife-mfcjh_jobs",
-      "sourceLabel": "Manulife (workday)",
+      "source": "board:workday:mmc-mmc",
+      "sourceLabel": "Marsh McLennan (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:mmc-mmc",
-      "sourceLabel": "Marsh McLennan (workday)",
+      "source": "board:workday:marvell-marvellcareers",
+      "sourceLabel": "Marvell (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2127,6 +2096,12 @@
     {
       "source": "board:workday:mckesson-external_careers",
       "sourceLabel": "McKesson (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:medline-medline",
+      "sourceLabel": "Medline (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2149,8 +2124,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:msd-searchjobs",
-      "sourceLabel": "MSD (workday)",
+      "source": "board:workday:web-externalcareersite",
+      "sourceLabel": "Newfold Digital (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2175,6 +2150,12 @@
     {
       "source": "board:workday:oaktree-oaktree",
       "sourceLabel": "Oaktree (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:oshkoshcorporation-oshkosh",
+      "sourceLabel": "Oshkosh (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2227,14 +2208,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:ptc-ptc",
-      "sourceLabel": "PTC (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:puma-jobs_at_puma",
-      "sourceLabel": "Puma (workday)",
+      "source": "board:workday:pwc-nonpublic_postings",
+      "sourceLabel": "PwC (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2245,14 +2220,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:r1rcm-r1rcm",
-      "sourceLabel": "R1 RCM (workday)",
+      "source": "board:workday:rakuten-kobo",
+      "sourceLabel": "Rakuten Kobo (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
     {
       "source": "board:workday:rbc-rbcearlytalent1",
       "sourceLabel": "RBC - Royal Bank of Canada (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:reliaquest-reliaquest_careers",
+      "sourceLabel": "ReliaQuest (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2281,8 +2262,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:quickenloans-rocket_careers",
+      "sourceLabel": "Rocket Companies (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:rocket-rocket_careers",
       "sourceLabel": "Rocket Software (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:rockwellautomation-external_rockwell_automation",
+      "sourceLabel": "Rockwell Automation (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2371,6 +2364,18 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:tencent-tencent_careers",
+      "sourceLabel": "Tencent (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:cigna-cignacareers",
+      "sourceLabel": "The Cigna Group (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:utaustin-utstaff",
       "sourceLabel": "The University of Texas at Austin (workday)",
       "tier": 3,
@@ -2389,20 +2394,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:tmx-tmx_careers",
-      "sourceLabel": "TMX (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:transunion-transunion",
       "sourceLabel": "TransUnion (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:trendmicro-external",
-      "sourceLabel": "Trend Micro (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2413,20 +2406,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:galileo-galileo_career_site",
-      "sourceLabel": "Universidad IEU S.C. (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:valeo-valeo_jobs",
       "sourceLabel": "Valeo (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:veripark-veripark",
-      "sourceLabel": "VeriPark (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2467,6 +2448,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:zoom-zoom",
+      "sourceLabel": "Zoom (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "newsletter:offcampusjobs4u",
       "sourceLabel": "OffCampusJobs4u — 2027 batch",
       "tier": 4,
@@ -2480,10 +2467,10 @@
     }
   ],
   "stats": {
-    "totalRoles": 53,
+    "totalRoles": 52,
     "newThisRun": 2,
-    "sourcesOk": 324,
-    "sourcesFailed": 156,
+    "sourcesOk": 321,
+    "sourcesFailed": 159,
     "closedTracked": 0
   }
 }
