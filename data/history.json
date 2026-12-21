@@ -999,7 +999,7 @@
     "2c7c1bb2c6674c1f": {
       "id": "2c7c1bb2c6674c1f",
       "firstSeenAt": "2026-08-25",
-      "lastSeenAt": "2026-11-06"
+      "lastSeenAt": "2026-12-21"
     },
     "c1c1be3735ce85d0": {
       "id": "c1c1be3735ce85d0",
@@ -1289,7 +1289,7 @@
     "6b2f9d5182f2a71f": {
       "id": "6b2f9d5182f2a71f",
       "firstSeenAt": "2026-08-28",
-      "lastSeenAt": "2026-12-20"
+      "lastSeenAt": "2026-12-21"
     },
     "9d69c630b1a40a90": {
       "id": "9d69c630b1a40a90",
@@ -2924,7 +2924,7 @@
     "f244f84ea1230327": {
       "id": "f244f84ea1230327",
       "firstSeenAt": "2026-10-24",
-      "lastSeenAt": "2026-12-20"
+      "lastSeenAt": "2026-12-21"
     },
     "a92b36ca3b4e7184": {
       "id": "a92b36ca3b4e7184",
@@ -3634,7 +3634,7 @@
     "0ee5fffb8a882944": {
       "id": "0ee5fffb8a882944",
       "firstSeenAt": "2026-11-09",
-      "lastSeenAt": "2026-12-20"
+      "lastSeenAt": "2026-12-21"
     },
     "2bbfba6dadd12bd8": {
       "id": "2bbfba6dadd12bd8",
@@ -4434,7 +4434,7 @@
     "3d550a1f9d1d4507": {
       "id": "3d550a1f9d1d4507",
       "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-12-20"
+      "lastSeenAt": "2026-12-21"
     },
     "8a4f86bdf113cb4c": {
       "id": "8a4f86bdf113cb4c",
@@ -4464,7 +4464,7 @@
     "d30c946297357eab": {
       "id": "d30c946297357eab",
       "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-11-24"
+      "lastSeenAt": "2026-12-21"
     },
     "1951cb00a2059bd6": {
       "id": "1951cb00a2059bd6",
@@ -4484,7 +4484,7 @@
     "5d4802836269d438": {
       "id": "5d4802836269d438",
       "firstSeenAt": "2026-11-24",
-      "lastSeenAt": "2026-11-24"
+      "lastSeenAt": "2026-12-21"
     },
     "1a3abfa4ded594d0": {
       "id": "1a3abfa4ded594d0",
@@ -4784,7 +4784,7 @@
     "4f50844678d88b41": {
       "id": "4f50844678d88b41",
       "firstSeenAt": "2026-12-01",
-      "lastSeenAt": "2026-12-18"
+      "lastSeenAt": "2026-12-21"
     },
     "a87c0b6ae85762a5": {
       "id": "a87c0b6ae85762a5",
@@ -5469,7 +5469,7 @@
     "8ba7c2f057664030": {
       "id": "8ba7c2f057664030",
       "firstSeenAt": "2026-12-12",
-      "lastSeenAt": "2026-12-20"
+      "lastSeenAt": "2026-12-21"
     },
     "7baacaa51148c7b0": {
       "id": "7baacaa51148c7b0",
@@ -5739,7 +5739,7 @@
     "fcc46a299c2b6fad": {
       "id": "fcc46a299c2b6fad",
       "firstSeenAt": "2026-12-19",
-      "lastSeenAt": "2026-12-20"
+      "lastSeenAt": "2026-12-21"
     },
     "ab87eedeae9f86b1": {
       "id": "ab87eedeae9f86b1",
@@ -5813,6 +5813,21 @@
     },
     "698a1f14dd1b8853": {
       "id": "698a1f14dd1b8853",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-21"
+    },
+    "d4a995bc1785812b": {
+      "id": "d4a995bc1785812b",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-21"
+    },
+    "f34d1a1221e19003": {
+      "id": "f34d1a1221e19003",
+      "firstSeenAt": "2026-12-21",
+      "lastSeenAt": "2026-12-21"
+    },
+    "f1d445d4ec84c913": {
+      "id": "f1d445d4ec84c913",
       "firstSeenAt": "2026-12-21",
       "lastSeenAt": "2026-12-21"
     }
