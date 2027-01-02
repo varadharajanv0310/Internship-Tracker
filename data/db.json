@@ -1,8 +1,184 @@
 {
-  "generatedAt": "2027-01-01T20:15:46.623Z",
+  "generatedAt": "2027-01-02T06:56:26.285Z",
   "runDate": "2027-01-02",
   "baselineRun": false,
   "roles": [
+    {
+      "id": "36c24992272a3168",
+      "company": "AVatara Defence",
+      "role": "Data Science Internship",
+      "location": "Pune, Maharashtra, India",
+      "locationBucket": "Other",
+      "stipend": "₹6000–23000",
+      "url": "https://unstop.com/internships/data-science-internship-avatara-defence-1910600",
+      "postedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "lastSeenAt": "2027-01-02",
+      "deadline": "2027-01-15",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Moderate",
+      "oddsScore": 64,
+      "oddsReasons": [
+        "+ Data science / analytics (K Labs, real govt data)",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "data",
+      "reputed": false,
+      "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
+      "leadWithTag": "DS",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "3b8004753034c669",
+      "company": "Sectona Technologies",
+      "role": "Trainee - Full Stack .Net Developer",
+      "location": "Mumbai, Maharashtra, India",
+      "locationBucket": "Other",
+      "stipend": null,
+      "url": "https://unstop.com/jobs/trainee-full-stack-net-developer-sectona-technologies-1910588",
+      "postedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "lastSeenAt": "2027-01-02",
+      "deadline": "2027-01-15",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Moderate",
+      "oddsScore": 63,
+      "oddsReasons": [
+        "+ Full-stack React/Next.js/TS (PDS Global, production)"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "56feafcca7be6959",
+      "company": "Opal Code",
+      "role": "Data Analyst Internship",
+      "location": "Remote, India",
+      "locationBucket": "Remote",
+      "stipend": "₹15000–20000",
+      "url": "https://unstop.com/internships/data-analyst-internship-opal-code-1910190",
+      "postedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "lastSeenAt": "2027-01-02",
+      "deadline": "2027-02-01",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Moderate",
+      "oddsScore": 51,
+      "oddsReasons": [
+        "- No direct overlap with his core stack",
+        "+ Remote-friendly",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "data",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "628484c292a4c8b4",
+      "company": "Broadcastwell",
+      "role": "AI Engineering Internship",
+      "location": "Remote, India",
+      "locationBucket": "Remote",
+      "stipend": "₹30000–30000",
+      "url": "https://unstop.com/internships/ai-engineering-internship-broadcastwell-1911103",
+      "postedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "lastSeenAt": "2027-01-02",
+      "deadline": "2027-01-16",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Moderate",
+      "oddsScore": 51,
+      "oddsReasons": [
+        "- No direct overlap with his core stack",
+        "+ Remote-friendly",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "ai-ml",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "afa00dc3918b102c",
+      "company": "SphinxHireAI",
+      "role": "Data Analyst",
+      "location": "Hyderabad, Telangana, India",
+      "locationBucket": "Other",
+      "stipend": "₹800000–800000",
+      "url": "https://unstop.com/jobs/data-analyst-sphinxhireai-1911236",
+      "postedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "lastSeenAt": "2027-01-02",
+      "deadline": "2027-01-16",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Moderate",
+      "oddsScore": 45,
+      "oddsReasons": [
+        "- No direct overlap with his core stack",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "data",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": true,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "ee9cf55ae90747f9",
+      "company": "Vortizo AI",
+      "role": "Full Stack Developer Internship",
+      "location": "Remote, India",
+      "locationBucket": "Remote",
+      "stipend": "₹35000–35000",
+      "url": "https://unstop.com/internships/full-stack-developer-internship-vortizo-ai-1910601",
+      "postedAt": "2027-01-02",
+      "firstSeenAt": "2026-11-22",
+      "lastSeenAt": "2027-01-02",
+      "deadline": "2027-01-15",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Strong",
+      "oddsScore": 72,
+      "oddsReasons": [
+        "+ Full-stack React/Next.js/TS (PDS Global, production)",
+        "+ Remote-friendly",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
     {
       "id": "1b466828b2ef7fc1",
       "company": "Global Health Logistics",
@@ -11,7 +187,7 @@
       "locationBucket": "Remote",
       "stipend": null,
       "url": "https://jobs.gusto.com/postings/global-health-logistics-health-data-analytics-intern-part-time-c7b342ef-329d-4297-9617-179362d6d3b4",
-      "postedAt": "2027-01-01",
+      "postedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "lastSeenAt": "2027-01-02",
       "deadline": null,
@@ -28,7 +204,64 @@
       "reputed": false,
       "leadWith": "K Labs (real Tamil Nadu govt data) + strata",
       "leadWithTag": "DS",
-      "isNew": true,
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "8213a74506e2aca1",
+      "company": "Brainta Giftinx INC",
+      "role": "Web Developer",
+      "location": "Indore, Madhya Pradesh, India",
+      "locationBucket": "Other",
+      "stipend": "₹360000–360000",
+      "url": "https://unstop.com/jobs/web-developer-brainta-giftinx-inc-1905954",
+      "postedAt": "2027-01-02",
+      "firstSeenAt": "2026-12-31",
+      "lastSeenAt": "2027-01-02",
+      "deadline": "2027-01-13",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Strong",
+      "oddsScore": 66,
+      "oddsReasons": [
+        "+ Full-stack React/Next.js/TS (PDS Global, production)",
+        "+ Paid role with a stated stipend"
+      ],
+      "category": "swe",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "124ff644228df3e4",
+      "company": "e-Hireo Global Solutions Pvt. Ltd.",
+      "role": "Generative AI Engineer",
+      "location": "Bangalore, Karnataka, India",
+      "locationBucket": "Other",
+      "stipend": null,
+      "url": "https://unstop.com/jobs/generative-ai-engineer-e-hireo-global-solutions-pvt-ltd-1898203",
+      "postedAt": "2027-01-02",
+      "firstSeenAt": "2026-12-29",
+      "lastSeenAt": "2027-01-02",
+      "deadline": "2027-01-11",
+      "tier": 3,
+      "source": "unstop:search",
+      "sourceLabel": "Unstop — paid internships",
+      "odds": "Strong",
+      "oddsScore": 66,
+      "oddsReasons": [
+        "+ LLM / RAG / agents (WEB PILOT, SEVA, 4 papers)"
+      ],
+      "category": "ai-ml",
+      "reputed": false,
+      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
+      "leadWithTag": "fullstack/fintech",
+      "isNew": false,
       "status": "open",
       "closedAt": null
     },
@@ -57,63 +290,6 @@
       "reputed": false,
       "leadWith": "SEVA + Calibration at Scale (4 papers)",
       "leadWithTag": "research",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "72b1b831297738e2",
-      "company": "INTELLIGENT SYSTEMS PRIVATE LIMITED",
-      "role": "AI Agent Development",
-      "location": "Bangalore",
-      "locationBucket": "Other",
-      "stipend": null,
-      "url": "https://internshala.com/internship/detail/ai-agent-development-internship-in-bangalore-at-intelligent-systems-private-limited1798710607",
-      "postedAt": null,
-      "firstSeenAt": "2027-01-01",
-      "lastSeenAt": "2027-01-02",
-      "deadline": null,
-      "tier": 3,
-      "source": "internshala:4",
-      "sourceLabel": "Internshala — software development — Chennai",
-      "odds": "Strong",
-      "oddsScore": 66,
-      "oddsReasons": [
-        "+ LLM / RAG / agents (WEB PILOT, SEVA, 4 papers)"
-      ],
-      "category": "ai-ml",
-      "reputed": false,
-      "leadWith": "WEB PILOT (voice agentic browser agent, Bhashini)",
-      "leadWithTag": "agentic-AI",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "8213a74506e2aca1",
-      "company": "Brainta Giftinx INC",
-      "role": "Web Developer",
-      "location": "Indore, Madhya Pradesh, India",
-      "locationBucket": "Other",
-      "stipend": "₹360000–360000",
-      "url": "https://unstop.com/jobs/web-developer-brainta-giftinx-inc-1905954",
-      "postedAt": "2027-01-01",
-      "firstSeenAt": "2026-12-31",
-      "lastSeenAt": "2027-01-02",
-      "deadline": "2027-01-13",
-      "tier": 3,
-      "source": "unstop:search",
-      "sourceLabel": "Unstop — paid internships",
-      "odds": "Strong",
-      "oddsScore": 66,
-      "oddsReasons": [
-        "+ Full-stack React/Next.js/TS (PDS Global, production)",
-        "+ Paid role with a stated stipend"
-      ],
-      "category": "swe",
-      "reputed": false,
-      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
-      "leadWithTag": "fullstack/fintech",
       "isNew": false,
       "status": "open",
       "closedAt": null
@@ -148,20 +324,20 @@
       "closedAt": null
     },
     {
-      "id": "124ff644228df3e4",
-      "company": "e-Hireo Global Solutions Pvt. Ltd.",
-      "role": "Generative AI Engineer",
-      "location": "Bangalore, Karnataka, India",
+      "id": "72b1b831297738e2",
+      "company": "INTELLIGENT SYSTEMS PRIVATE LIMITED",
+      "role": "AI Agent Development",
+      "location": "Bangalore",
       "locationBucket": "Other",
       "stipend": null,
-      "url": "https://unstop.com/jobs/generative-ai-engineer-e-hireo-global-solutions-pvt-ltd-1898203",
-      "postedAt": "2027-01-01",
-      "firstSeenAt": "2026-12-29",
+      "url": "https://internshala.com/internship/detail/ai-agent-development-internship-in-bangalore-at-intelligent-systems-private-limited1798710607",
+      "postedAt": null,
+      "firstSeenAt": "2027-01-01",
       "lastSeenAt": "2027-01-02",
-      "deadline": "2027-01-11",
+      "deadline": null,
       "tier": 3,
-      "source": "unstop:search",
-      "sourceLabel": "Unstop — paid internships",
+      "source": "internshala:4",
+      "sourceLabel": "Internshala — software development — Chennai",
       "odds": "Strong",
       "oddsScore": 66,
       "oddsReasons": [
@@ -169,6 +345,35 @@
       ],
       "category": "ai-ml",
       "reputed": false,
+      "leadWith": "WEB PILOT (voice agentic browser agent, Bhashini)",
+      "leadWithTag": "agentic-AI",
+      "isNew": false,
+      "status": "open",
+      "closedAt": null
+    },
+    {
+      "id": "f3e73679fa1ea614",
+      "company": "Philips",
+      "role": "Intern - Software developer",
+      "location": "Chennai, India",
+      "locationBucket": "Chennai",
+      "stipend": null,
+      "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774",
+      "postedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
+      "lastSeenAt": "2027-01-02",
+      "deadline": null,
+      "tier": 2,
+      "source": "tracker:swe",
+      "sourceLabel": "speedyapply 2027 SWE — INTERN_INTL",
+      "odds": "Moderate",
+      "oddsScore": 52,
+      "oddsReasons": [
+        "- No direct overlap with his core stack",
+        "+ Chennai — home city, no relocation friction"
+      ],
+      "category": "swe",
+      "reputed": true,
       "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
       "leadWithTag": "fullstack/fintech",
       "isNew": false,
@@ -323,28 +528,28 @@
       "closedAt": null
     },
     {
-      "id": "f3e73679fa1ea614",
-      "company": "Philips",
-      "role": "Intern - Software developer",
-      "location": "Chennai, India",
-      "locationBucket": "Chennai",
+      "id": "bd5ee8dae9a2b0af",
+      "company": "Glydways",
+      "role": "Autonomy Software Engineering Intern",
+      "location": "Remote",
+      "locationBucket": "Remote",
       "stipend": null,
-      "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774",
+      "url": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
       "postedAt": "2026-12-31",
-      "firstSeenAt": "2027-01-01",
+      "firstSeenAt": "2026-12-31",
       "lastSeenAt": "2027-01-02",
       "deadline": null,
       "tier": 2,
       "source": "tracker:swe",
       "sourceLabel": "speedyapply 2027 SWE — INTERN_INTL",
       "odds": "Moderate",
-      "oddsScore": 52,
+      "oddsScore": 48,
       "oddsReasons": [
         "- No direct overlap with his core stack",
-        "+ Chennai — home city, no relocation friction"
+        "+ Remote-friendly"
       ],
       "category": "swe",
-      "reputed": true,
+      "reputed": false,
       "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
       "leadWithTag": "fullstack/fintech",
       "isNew": false,
@@ -371,35 +576,6 @@
       "oddsReasons": [
         "- No direct overlap with his core stack",
         "+ Paid role with a stated stipend"
-      ],
-      "category": "swe",
-      "reputed": false,
-      "leadWith": "PDS Global — production fintech full-stack lead (Next.js/TS)",
-      "leadWithTag": "fullstack/fintech",
-      "isNew": false,
-      "status": "open",
-      "closedAt": null
-    },
-    {
-      "id": "bd5ee8dae9a2b0af",
-      "company": "Glydways",
-      "role": "Autonomy Software Engineering Intern",
-      "location": "Remote",
-      "locationBucket": "Remote",
-      "stipend": null,
-      "url": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
-      "postedAt": "2026-12-30",
-      "firstSeenAt": "2026-12-31",
-      "lastSeenAt": "2027-01-02",
-      "deadline": null,
-      "tier": 2,
-      "source": "tracker:swe",
-      "sourceLabel": "speedyapply 2027 SWE — INTERN_INTL",
-      "odds": "Moderate",
-      "oddsScore": 48,
-      "oddsReasons": [
-        "- No direct overlap with his core stack",
-        "+ Remote-friendly"
       ],
       "category": "swe",
       "reputed": false,
@@ -1403,6 +1579,342 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "internshala:0",
+      "sourceLabel": "Internshala — computer science — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:1",
+      "sourceLabel": "Internshala — computer science — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:2",
+      "sourceLabel": "Internshala — computer science — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:3",
+      "sourceLabel": "Internshala — computer science — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:4",
+      "sourceLabel": "Internshala — software development — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:5",
+      "sourceLabel": "Internshala — software development — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:6",
+      "sourceLabel": "Internshala — software development — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:7",
+      "sourceLabel": "Internshala — software development — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:8",
+      "sourceLabel": "Internshala — data science — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:9",
+      "sourceLabel": "Internshala — data science — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:10",
+      "sourceLabel": "Internshala — data science — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:11",
+      "sourceLabel": "Internshala — data science — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:12",
+      "sourceLabel": "Internshala — machine learning — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:13",
+      "sourceLabel": "Internshala — machine learning — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:14",
+      "sourceLabel": "Internshala — machine learning — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:15",
+      "sourceLabel": "Internshala — machine learning — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:16",
+      "sourceLabel": "Internshala — artificial intelligence — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:17",
+      "sourceLabel": "Internshala — artificial intelligence — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:18",
+      "sourceLabel": "Internshala — artificial intelligence — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:19",
+      "sourceLabel": "Internshala — artificial intelligence — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:20",
+      "sourceLabel": "Internshala — web development — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:21",
+      "sourceLabel": "Internshala — web development — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:22",
+      "sourceLabel": "Internshala — web development — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:23",
+      "sourceLabel": "Internshala — web development — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:24",
+      "sourceLabel": "Internshala — full stack development — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:25",
+      "sourceLabel": "Internshala — full stack development — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:26",
+      "sourceLabel": "Internshala — full stack development — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:27",
+      "sourceLabel": "Internshala — full stack development — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:28",
+      "sourceLabel": "Internshala — python/django — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:29",
+      "sourceLabel": "Internshala — python/django — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:30",
+      "sourceLabel": "Internshala — python/django — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:31",
+      "sourceLabel": "Internshala — python/django — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:32",
+      "sourceLabel": "Internshala — backend development — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:33",
+      "sourceLabel": "Internshala — backend development — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:34",
+      "sourceLabel": "Internshala — backend development — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:35",
+      "sourceLabel": "Internshala — backend development — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:36",
+      "sourceLabel": "Internshala — frontend development — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:37",
+      "sourceLabel": "Internshala — frontend development — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:38",
+      "sourceLabel": "Internshala — frontend development — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:39",
+      "sourceLabel": "Internshala — frontend development — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:40",
+      "sourceLabel": "Internshala — cyber security — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:41",
+      "sourceLabel": "Internshala — cyber security — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:42",
+      "sourceLabel": "Internshala — cyber security — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:43",
+      "sourceLabel": "Internshala — cyber security — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:44",
+      "sourceLabel": "Internshala — devops — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:45",
+      "sourceLabel": "Internshala — devops — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:46",
+      "sourceLabel": "Internshala — devops — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:47",
+      "sourceLabel": "Internshala — devops — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:48",
+      "sourceLabel": "Internshala — mobile app development — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:49",
+      "sourceLabel": "Internshala — mobile app development — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:50",
+      "sourceLabel": "Internshala — mobile app development — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:51",
+      "sourceLabel": "Internshala — mobile app development — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:52",
+      "sourceLabel": "Internshala — ui/ux design — Chennai",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:53",
+      "sourceLabel": "Internshala — ui/ux design — work from home",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:54",
+      "sourceLabel": "Internshala — ui/ux design — Chennai p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "internshala:55",
+      "sourceLabel": "Internshala — ui/ux design — work from home p2",
+      "tier": 3,
+      "error": "HTTP 403 Forbidden"
+    },
+    {
       "source": "board:workday:abb-external_career_page",
       "sourceLabel": "ABB (workday)",
       "tier": 3,
@@ -1505,6 +2017,12 @@
       "error": "HTTP 404 Not Found"
     },
     {
+      "source": "board:workday:autodesk-ext",
+      "sourceLabel": "Autodesk (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:dealertire-ami",
       "sourceLabel": "Automated Media (workday)",
       "tier": 3,
@@ -1519,6 +2037,12 @@
     {
       "source": "board:workday:accenture-avanadecareers",
       "sourceLabel": "Avanade (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:avnet-external",
+      "sourceLabel": "Avnet (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1549,12 +2073,6 @@
     {
       "source": "board:workday:binus-lifeatbinus",
       "sourceLabel": "BINA UNIVERSITY (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:biotechne-biotechne",
-      "sourceLabel": "Bio-Techne (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1691,12 +2209,6 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:dentsuaegis-dan_global",
-      "sourceLabel": "dentsu (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:greenhouse:doctolib",
       "sourceLabel": "Doctolib (greenhouse)",
       "tier": 3,
@@ -1751,12 +2263,6 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:hrhub-euronext_career_page",
-      "sourceLabel": "Euronext (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:evergreenix-external-careers2",
       "sourceLabel": "Everfox (workday)",
       "tier": 3,
@@ -1787,6 +2293,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:fnz-fnz_careers",
+      "sourceLabel": "FNZ (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:ashby:furiosa-ai",
       "sourceLabel": "FuriosaAI (ashby)",
       "tier": 3,
@@ -1799,8 +2311,20 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:gdit-external_career_site",
+      "sourceLabel": "GDIT (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:geaerospace-ge_externalsite",
       "sourceLabel": "GE Aerospace (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:gehc-gehc_externalsite",
+      "sourceLabel": "GE HealthCare (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -1841,6 +2365,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:haemonetics-hae",
+      "sourceLabel": "Haemonetics (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:harman-harman",
       "sourceLabel": "Harman (workday)",
       "tier": 3,
@@ -1871,26 +2401,8 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
-      "source": "board:workday:hp-exteu-ac-careersite",
-      "sourceLabel": "HP (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
       "source": "board:workday:huntsman-huntsman",
       "sourceLabel": "Huntsman (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:synnex-hyvecareers",
-      "sourceLabel": "Hyve Solutions (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:iff-iff_careers",
-      "sourceLabel": "IFF (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2081,6 +2593,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:oaktree-oaktree",
+      "sourceLabel": "Oaktree (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:oshkoshcorporation-oshkosh",
       "sourceLabel": "Oshkosh (workday)",
       "tier": 3,
@@ -2099,6 +2617,12 @@
       "error": "HTTP 404 Not Found"
     },
     {
+      "source": "board:workday:psu-psu_staff",
+      "sourceLabel": "Penn State (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:philips-jobs-and-careers",
       "sourceLabel": "Philips (workday)",
       "tier": 3,
@@ -2109,6 +2633,12 @@
       "sourceLabel": "PhonePe (greenhouse)",
       "tier": 3,
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "board:workday:pluxee-pluxee_career_site",
+      "sourceLabel": "Pluxee (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "source": "board:workday:pnc-external",
@@ -2149,12 +2679,6 @@
     {
       "source": "board:workday:r1rcm-r1rcm",
       "sourceLabel": "R1 RCM (workday)",
-      "tier": 3,
-      "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "board:workday:rakuten-kobo",
-      "sourceLabel": "Rakuten Kobo (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2231,6 +2755,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:sec-samsung_careers",
+      "sourceLabel": "Samsung (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:onehealthineers-shsjb",
       "sourceLabel": "Siemens Healthineers (workday)",
       "tier": 3,
@@ -2251,6 +2781,12 @@
     {
       "source": "board:workday:statestreet-global",
       "sourceLabel": "State Street (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
+      "source": "board:workday:suncor-suncor_external",
+      "sourceLabel": "Suncor (workday)",
       "tier": 3,
       "error": "HTTP 429 Too Many Requests"
     },
@@ -2375,6 +2911,12 @@
       "error": "HTTP 429 Too Many Requests"
     },
     {
+      "source": "board:workday:warnerbros-global",
+      "sourceLabel": "Warner Bros. Discovery (workday)",
+      "tier": 3,
+      "error": "HTTP 429 Too Many Requests"
+    },
+    {
       "source": "board:workday:welocalize-welocalize",
       "sourceLabel": "Welocalize (workday)",
       "tier": 3,
@@ -2424,10 +2966,10 @@
     }
   ],
   "stats": {
-    "totalRoles": 47,
-    "newThisRun": 1,
-    "sourcesOk": 303,
-    "sourcesFailed": 177,
+    "totalRoles": 53,
+    "newThisRun": 5,
+    "sourcesOk": 242,
+    "sourcesFailed": 238,
     "closedTracked": 0
   }
 }
